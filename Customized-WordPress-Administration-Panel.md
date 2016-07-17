@@ -1,3 +1,3 @@
 The App Manager Plugin
-![Screenshot of App Manager Plugin]( App-Management-Dashboard/Screen Shot 2016-07-17 at 2.10.15 PM.png)
+![](https://raw.githubusercontent.com/KellyParks/App-Management-Dashboard/master/Screen%20Shot%202016-07-17%20at%202.10.15%20PM.png)
 
